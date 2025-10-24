@@ -1,5 +1,4 @@
 def second_largest(a: int, b: int, c: int) -> int:
-    """Return the second largest of three numbers."""
     nums = [a, b, c]
     nums.sort()
     return nums[1]

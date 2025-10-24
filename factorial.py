@@ -1,8 +1,4 @@
 def factorial(n: int) -> int:
-    """Return factorial of n using recursion.
-
-    Raises ValueError for negative inputs.
-    """
     if n < 0:
         raise ValueError("factorial() not defined for negative values")
     if n == 0:
@@ -11,4 +7,4 @@ def factorial(n: int) -> int:
 
 
 if __name__ == "__main__":
-    print(factorial(5))  # 120
+    print(factorial(5)) 
